@@ -1,0 +1,140 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : SYS_TOP
+Version: K-2015.06
+Date   : Fri Oct  3 20:29:20 2025
+****************************************
+
+Operating Conditions: scmetro_tsmc_cl013g_rvt_ss_1p08v_125c   Library: scmetro_tsmc_cl013g_rvt_ss_1p08v_125c
+Wire Load Model Mode: top
+
+  Startpoint: Register_File_DUT/Register_reg[1][7]
+              (rising edge-triggered flip-flop clocked by DFTCLK)
+  Endpoint: ALU_DUT/ALU_OUT_reg[0]
+            (rising edge-triggered flip-flop clocked by DFTCLK)
+  Path Group: DFTCLK
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock DFTCLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  Register_File_DUT/Register_reg[1][7]/CK (SDFFRHQX2M)
+                                                          0.00       0.00 r
+  Register_File_DUT/Register_reg[1][7]/Q (SDFFRHQX2M)     0.27       0.27 r
+  Register_File_DUT/U141/Y (INVX2M)                       0.06       0.33 f
+  Register_File_DUT/U140/Y (INVX6M)                       0.10       0.43 r
+  Register_File_DUT/REG1[7] (Register_File_WIDTH8_test_1)
+                                                          0.00       0.43 r
+  ALU_DUT/B[7] (ALU_DATA_WIDTH8_test_1)                   0.00       0.43 r
+  ALU_DUT/div_58/b[7] (ALU_DATA_WIDTH8_DW_div_uns_1)      0.00       0.43 r
+  ALU_DUT/div_58/U5/Y (INVX4M)                            0.09       0.52 f
+  ALU_DUT/div_58/U41/Y (NAND2BX4M)                        0.10       0.62 r
+  ALU_DUT/div_58/U40/Y (INVX4M)                           0.07       0.69 f
+  ALU_DUT/div_58/U29/Y (NAND2X8M)                         0.07       0.76 r
+  ALU_DUT/div_58/U58/Y (CLKINVX8M)                        0.06       0.81 f
+  ALU_DUT/div_58/U36/Y (NAND2X6M)                         0.06       0.87 r
+  ALU_DUT/div_58/U47/Y (CLKINVX8M)                        0.06       0.93 f
+  ALU_DUT/div_58/U78/Y (NAND2X4M)                         0.06       0.99 r
+  ALU_DUT/div_58/U77/Y (CLKINVX2M)                        0.06       1.06 f
+  ALU_DUT/div_58/U115/Y (NAND2X2M)                        0.08       1.14 r
+  ALU_DUT/div_58/U24/Y (NAND2X3M)                         0.08       1.22 f
+  ALU_DUT/div_58/U121/Y (NAND2X1M)                        0.08       1.30 r
+  ALU_DUT/div_58/U124/Y (NAND3X2M)                        0.09       1.39 f
+  ALU_DUT/div_58/U60/Y (NAND2X2M)                         0.09       1.48 r
+  ALU_DUT/div_58/U8/Y (INVX4M)                            0.05       1.53 f
+  ALU_DUT/div_58/U51/Y (INVX2M)                           0.07       1.60 r
+  ALU_DUT/div_58/U117/Y (NAND2X4M)                        0.07       1.67 f
+  ALU_DUT/div_58/U50/Y (NAND2X6M)                         0.10       1.77 r
+  ALU_DUT/div_58/u_div/u_fa_PartRem_0_5_1/CO (ADDFHX8M)
+                                                          0.32       2.09 r
+  ALU_DUT/div_58/u_div/u_fa_PartRem_0_5_2/CO (ADDFHX4M)
+                                                          0.16       2.25 r
+  ALU_DUT/div_58/U48/Y (INVX4M)                           0.03       2.29 f
+  ALU_DUT/div_58/U31/Y (NOR2X2M)                          0.16       2.45 r
+  ALU_DUT/div_58/U22/Y (MXI2X4M)                          0.18       2.63 r
+  ALU_DUT/div_58/u_div/u_fa_PartRem_0_4_1/CO (ADDFHX4M)
+                                                          0.39       3.02 r
+  ALU_DUT/div_58/u_div/u_fa_PartRem_0_4_2/CO (ADDFHX2M)
+                                                          0.16       3.18 r
+  ALU_DUT/div_58/u_div/u_fa_PartRem_0_4_3/CO (ADDFHX2M)
+                                                          0.16       3.34 r
+  ALU_DUT/div_58/U125/Y (INVX2M)                          0.05       3.39 f
+  ALU_DUT/div_58/U131/Y (OR2X4M)                          0.19       3.59 f
+  ALU_DUT/div_58/U130/Y (MXI2X6M)                         0.13       3.72 f
+  ALU_DUT/div_58/U62/Y (NAND2X3M)                         0.08       3.80 r
+  ALU_DUT/div_58/U95/Y (NAND3X4M)                         0.11       3.92 f
+  ALU_DUT/div_58/U11/Y (NAND2X4M)                         0.09       4.01 r
+  ALU_DUT/div_58/U45/Y (NAND3X4M)                         0.10       4.10 f
+  ALU_DUT/div_58/u_div/u_fa_PartRem_0_3_3/CO (ADDFHX4M)
+                                                          0.24       4.34 f
+  ALU_DUT/div_58/U110/Y (NAND2X3M)                        0.08       4.42 r
+  ALU_DUT/div_58/U112/Y (NAND3X4M)                        0.10       4.52 f
+  ALU_DUT/div_58/U114/Y (INVX4M)                          0.09       4.61 r
+  ALU_DUT/div_58/U13/Y (OR2X4M)                           0.13       4.74 r
+  ALU_DUT/div_58/U61/Y (MX2X1M)                           0.26       5.00 f
+  ALU_DUT/div_58/U15/Y (CLKNAND2X2M)                      0.10       5.10 r
+  ALU_DUT/div_58/U6/Y (NAND3X4M)                          0.09       5.19 f
+  ALU_DUT/div_58/u_div/u_fa_PartRem_0_2_3/CO (ADDFHX4M)
+                                                          0.22       5.42 f
+  ALU_DUT/div_58/u_div/u_fa_PartRem_0_2_4/CO (ADDFHX4M)
+                                                          0.22       5.64 f
+  ALU_DUT/div_58/u_div/u_fa_PartRem_0_2_5/CO (ADDFHX4M)
+                                                          0.22       5.85 f
+  ALU_DUT/div_58/U20/Y (INVX4M)                           0.07       5.92 r
+  ALU_DUT/div_58/U133/Y (NAND2BX2M)                       0.13       6.05 r
+  ALU_DUT/div_58/U18/Y (INVX4M)                           0.07       6.12 f
+  ALU_DUT/div_58/U52/Y (MXI2X2M)                          0.13       6.26 r
+  ALU_DUT/div_58/U17/Y (INVX3M)                           0.07       6.33 f
+  ALU_DUT/div_58/U26/Y (CLKNAND2X2M)                      0.08       6.41 r
+  ALU_DUT/div_58/U43/Y (NAND3X4M)                         0.10       6.51 f
+  ALU_DUT/div_58/U42/Y (CLKNAND2X2M)                      0.07       6.58 r
+  ALU_DUT/div_58/U82/Y (NAND3X2M)                         0.10       6.68 f
+  ALU_DUT/div_58/u_div/u_fa_PartRem_0_1_4/CO (ADDFHX2M)
+                                                          0.25       6.94 f
+  ALU_DUT/div_58/u_div/u_fa_PartRem_0_1_5/CO (ADDFHX4M)
+                                                          0.23       7.16 f
+  ALU_DUT/div_58/u_div/u_fa_PartRem_0_1_6/CO (ADDFHX4M)
+                                                          0.22       7.38 f
+  ALU_DUT/div_58/U162/Y (NOR2BX8M)                        0.13       7.51 f
+  ALU_DUT/div_58/U161/Y (MXI2X6M)                         0.12       7.64 f
+  ALU_DUT/div_58/u_div/u_fa_PartRem_0_0_1/CO (ADDFHX4M)
+                                                          0.35       7.99 f
+  ALU_DUT/div_58/u_div/u_fa_PartRem_0_0_2/CO (ADDFHX4M)
+                                                          0.22       8.21 f
+  ALU_DUT/div_58/u_div/u_fa_PartRem_0_0_3/CO (ADDFHX4M)
+                                                          0.22       8.43 f
+  ALU_DUT/div_58/u_div/u_fa_PartRem_0_0_4/CO (ADDFHX4M)
+                                                          0.22       8.65 f
+  ALU_DUT/div_58/u_div/u_fa_PartRem_0_0_5/CO (ADDFHX4M)
+                                                          0.22       8.87 f
+  ALU_DUT/div_58/u_div/u_fa_PartRem_0_0_6/CO (ADDFHX4M)
+                                                          0.22       9.10 f
+  ALU_DUT/div_58/u_div/u_fa_PartRem_0_0_7/CO (ADDFHX4M)
+                                                          0.22       9.31 f
+  ALU_DUT/div_58/quotient[0] (ALU_DATA_WIDTH8_DW_div_uns_1)
+                                                          0.00       9.31 f
+  ALU_DUT/U31/Y (NOR2X4M)                                 0.08       9.40 r
+  ALU_DUT/U29/Y (AO21X4M)                                 0.14       9.53 r
+  ALU_DUT/U30/Y (NOR2X2M)                                 0.03       9.57 f
+  ALU_DUT/ALU_OUT_reg[0]/D (SDFFRHQX1M)                   0.00       9.57 f
+  data arrival time                                                  9.57
+
+  clock DFTCLK (rise edge)                               10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.20       9.80
+  ALU_DUT/ALU_OUT_reg[0]/CK (SDFFRHQX1M)                  0.00       9.80 r
+  library setup time                                     -0.21       9.59
+  data required time                                                 9.59
+  --------------------------------------------------------------------------
+  data required time                                                 9.59
+  data arrival time                                                 -9.57
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.02
+
+
+1

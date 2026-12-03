@@ -1,0 +1,47 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay min
+        -max_paths 1
+Design : SYS_TOP
+Version: K-2015.06
+Date   : Fri Oct  3 20:29:20 2025
+****************************************
+
+Operating Conditions: scmetro_tsmc_cl013g_rvt_ff_1p32v_m40c   Library: scmetro_tsmc_cl013g_rvt_ff_1p32v_m40c
+Wire Load Model Mode: top
+
+  Startpoint: Register_File_DUT/Register_reg[1][6]
+              (rising edge-triggered flip-flop clocked by DFTCLK)
+  Endpoint: Register_File_DUT/Register_reg[1][7]
+            (rising edge-triggered flip-flop clocked by DFTCLK)
+  Path Group: DFTCLK
+  Path Type: min
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock DFTCLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  Register_File_DUT/Register_reg[1][6]/CK (SDFFRHQX2M)
+                                                          0.00       0.00 r
+  Register_File_DUT/Register_reg[1][6]/Q (SDFFRHQX2M)     0.29       0.29 r
+  Register_File_DUT/Register_reg[1][7]/SI (SDFFRHQX2M)
+                                                          0.00       0.29 r
+  data arrival time                                                  0.29
+
+  clock DFTCLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.10       0.10
+  Register_File_DUT/Register_reg[1][7]/CK (SDFFRHQX2M)
+                                                          0.00       0.10 r
+  library hold time                                      -0.13      -0.03
+  data required time                                                -0.03
+  --------------------------------------------------------------------------
+  data required time                                                -0.03
+  data arrival time                                                 -0.29
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.32
+
+
+1
