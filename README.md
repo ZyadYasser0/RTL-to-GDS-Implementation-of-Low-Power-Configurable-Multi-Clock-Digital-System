@@ -12,7 +12,8 @@ A low-power, configurable multi-clock digital system written in Verilog HDL and 
 
 ## Top-Level Block Diagram
 
-![SYS_TOP Block Diagram](docs/images/top_module_block_diagram.png)
+![SYS_TOP Block Diagram]
+<img width="1070" height="628" alt="top_module_block_diagram" src="https://github.com/user-attachments/assets/be06ce0b-2a0f-4d47-a1ea-25c32fa91099" />
 
 *Figure: SYS_TOP architecture showing the UART, controller, register file, ALU, async FIFO, and clock/reset management blocks.*
 
